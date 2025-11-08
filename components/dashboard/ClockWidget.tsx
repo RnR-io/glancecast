@@ -105,7 +105,7 @@ export default function ClockWidget({ className, location, ...props }: ClockWidg
 
   const getFormattedDate = () => {
       if (!time) return '';
-      return time.toLocaleDateString([], { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+      return time.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
   }
 
   return (
